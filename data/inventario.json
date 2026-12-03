@@ -1,0 +1,137 @@
+[
+  {
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "categoria": "Skincare",
+    "cantidad_existente": 7,
+    "proveedor": "Lab Botánico Andino",
+    "valor_compra": 34000,
+    "valor_venta": 85000
+  },
+  {
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "categoria": "Skincare",
+    "cantidad_existente": 6,
+    "proveedor": "BioExtractos Antioquia",
+    "valor_compra": 32000,
+    "valor_venta": 78000
+  },
+  {
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "categoria": "Skincare",
+    "cantidad_existente": 28,
+    "proveedor": "Lab Botánico Andino",
+    "valor_compra": 22000,
+    "valor_venta": 48000
+  },
+  {
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "categoria": "Skincare",
+    "cantidad_existente": 18,
+    "proveedor": "BioExtractos Antioquia",
+    "valor_compra": 31000,
+    "valor_venta": 69000
+  },
+  {
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "categoria": "Skincare",
+    "cantidad_existente": 14,
+    "proveedor": "Lab Botánico Andino",
+    "valor_compra": 36000,
+    "valor_venta": 82000
+  },
+  {
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "categoria": "Maquillaje",
+    "cantidad_existente": 8,
+    "proveedor": "Cosmética Natural del Valle",
+    "valor_compra": 19000,
+    "valor_venta": 49000
+  },
+  {
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "categoria": "Maquillaje",
+    "cantidad_existente": 15,
+    "proveedor": "Cosmética Natural del Valle",
+    "valor_compra": 44000,
+    "valor_venta": 94000
+  },
+  {
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "categoria": "Maquillaje",
+    "cantidad_existente": 5,
+    "proveedor": "Cosmética Natural del Valle",
+    "valor_compra": 18000,
+    "valor_venta": 42000
+  },
+  {
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "categoria": "Maquillaje",
+    "cantidad_existente": 22,
+    "proveedor": "Cosmética Natural del Valle",
+    "valor_compra": 25000,
+    "valor_venta": 56000
+  },
+  {
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "categoria": "Maquillaje",
+    "cantidad_existente": 30,
+    "proveedor": "Esencias del Caribe SAS",
+    "valor_compra": 15000,
+    "valor_venta": 36000
+  },
+  {
+    "id_producto": "AUR-011",
+    "producto": "Exfoliante Corporal de Café Colombiano y Panela",
+    "categoria": "Cuidado Corporal",
+    "cantidad_existente": 42,
+    "proveedor": "Esencias del Caribe SAS",
+    "valor_compra": 20000,
+    "valor_venta": 55000
+  },
+  {
+    "id_producto": "AUR-012",
+    "producto": "Aceite Corporal Seco de Maracuyá y Jojoba",
+    "categoria": "Cuidado Corporal",
+    "cantidad_existente": 38,
+    "proveedor": "Esencias del Caribe SAS",
+    "valor_compra": 26000,
+    "valor_venta": 72000
+  },
+  {
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "categoria": "Cuidado Corporal",
+    "cantidad_existente": 35,
+    "proveedor": "BioExtractos Antioquia",
+    "valor_compra": 24000,
+    "valor_venta": 64000
+  },
+  {
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "categoria": "Cuidado Corporal",
+    "cantidad_existente": 40,
+    "proveedor": "Lab Botánico Andino",
+    "valor_compra": 16000,
+    "valor_venta": 45000
+  },
+  {
+    "id_producto": "AUR-015",
+    "producto": "Crema Reparadora de Manos de Caléndula y Avena",
+    "categoria": "Cuidado Corporal",
+    "cantidad_existente": 45,
+    "proveedor": "Esencias del Caribe SAS",
+    "valor_compra": 14000,
+    "valor_venta": 38000
+  }
+]

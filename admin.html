@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurea Colombia — Dashboard Ejecutivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Izquierda -->
+    <aside class="sidebar" aria-label="Navegación lateral">
+      <a href="index.html" class="brand-lockup">
+        <div class="brand-mark">✿</div>
+        <div class="brand-text">
+          <strong>AUREA</strong>
+          <span>COLOMBIA</span>
+        </div>
+      </a>
+
+      <nav class="side-nav">
+        <a href="admin.html" class="side-link active">◈ Resumen</a>
+        <a href="index.html" class="side-link">🛍 Tienda Virtual</a>
+        <a href="#top-productos" class="side-link">★ Top Productos</a>
+        <a href="#analitica-picos" class="side-link">◔ Picos y Stock</a>
+        <a href="#rentabilidad" class="side-link">▤ Rentabilidad</a>
+        <a href="#campanas-email" class="side-link">✉ Email Marketing</a>
+      </nav>
+
+      <!-- Tarjeta Producto Estrella en Sidebar (estilo Radiance Serum) -->
+      <div class="side-promo">
+        <div class="promo-img-wrap">
+          <img
+            src="img/AUR-001.jpg"
+            alt="Sérum Vitamina C & Café Verde"
+            onerror="if(!this.dataset.p){this.dataset.p=1;this.src='img/AUR-001.png';}else if(!this.dataset.w){this.dataset.w=1;this.src='img/AUR-001.webp';}else{this.style.display='none';}"
+          />
+        </div>
+        <span class="side-promo-tag">Producto #1 en ventas</span>
+        <h4>Sérum Vitamina C</h4>
+        <p>Café verde colombiano. 106 uds vendidas.</p>
+        <a href="index.html" class="btn-dark" style="width:100%;">Ver en Tienda ↗</a>
+      </div>
+    </aside>
+
+    <!-- Área Principal -->
+    <main class="main-area">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="search-pill">
+          <span>🔍</span>
+          <input id="adminSearch" type="search" placeholder="Filtrar producto en la tabla..." aria-label="Buscar producto" />
+        </div>
+
+        <div class="topbar-controls">
+          <button class="soft-pill active" data-year="ALL" type="button">📅 2025 – 2026</button>
+          <button class="soft-pill" data-year="2025" type="button">2025</button>
+          <button class="soft-pill" data-year="2026" type="button">2026</button>
+          <a href="#analitica-picos" class="icon-btn" title="Alertas de inventario bajo">
+            🔔<span class="dot-alert" aria-hidden="true"></span>
+          </a>
+          <a href="#campanas-email" class="icon-btn" title="Campañas de Email Marketing">✉</a>
+          <div class="avatar-circle" title="Aurea Admin">AC</div>
+        </div>
+      </header>
+
+      <!-- Fila 1: Hero Banner con Tarjeta Oscura Flotante + Columna KPIs -->
+      <section class="top-grid">
+        <article class="hero-card">
+          <div>
+            <span class="hero-eyebrow">Cosmética Consciente · Colombia ✨</span>
+            <h1 class="hero-title">
+              Piel Radiante.<br />
+              Decisiones <span class="accent-word">Claras.</span>
+            </h1>
+            <p class="hero-desc">
+              Monitorea en tiempo real el rendimiento de Aurea Colombia: ventas históricas 2025–2026,
+              picos de temporadas especiales, alertas de inventario y oportunidades de campaña.
+            </p>
+            <a href="index.html" class="btn-blush">
+              Explorar Catálogo <span class="circle-arrow">↗</span>
+            </a>
+
+            <div class="hero-bottom-meta">
+              <div class="avatar-stack" aria-hidden="true">
+                <span>SK</span><span>MQ</span><span>CP</span>
+              </div>
+              <div>
+                <strong id="heroUnitsText" style="font-size:0.88rem;display:block;">596 Unidades</strong>
+                <span style="font-size:0.72rem;color:var(--text-muted);" id="heroTransText">300 pedidos validados</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tarjeta Oscura Flotante (estilo Skin Health Score) -->
+          <aside class="floating-dark-card" aria-label="Margen global y tendencia">
+            <div class="dark-card-head">
+              <span>Margen Bruto Global</span>
+              <span class="circle-arrow" style="background:rgba(255,255,255,0.14);color:#fff;">↗</span>
+            </div>
+            <div class="dark-card-score">
+              <strong id="darkMarginVal">57.9%</strong>
+              <span>/ utilidad neta</span>
+            </div>
+            <span class="dark-card-trend" id="darkPeakText">+54.6% ingresos en fechas pico</span>
+            <svg id="heroSparkline" class="sparkline-svg" viewBox="0 0 240 62" preserveAspectRatio="none" aria-hidden="true"></svg>
+          </aside>
+        </article>
+
+        <!-- Columna Derecha de KPIs -->
+        <div class="kpi-side-col">
+          <article class="soft-card">
+            <div class="kpi-split-row">
+              <div>
+                <span class="kpi-label">Ventas Totales</span>
+                <div>
+                  <strong class="kpi-big" id="kpiVentas">$0</strong>
+                  <span class="kpi-delta" id="kpiOrdersDelta">300 pedidos</span>
+                </div>
+              </div>
+              <span class="circle-arrow" style="border:1px solid var(--border);">↗</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="kpi-split-row">
+              <div>
+                <span class="kpi-label">Utilidad Bruta</span>
+                <div>
+                  <strong class="kpi-big" id="kpiUtilidad">$0</strong>
+                  <span class="kpi-delta" id="kpiMarginDelta">+57.9%</span>
+                </div>
+              </div>
+              <div id="marginDonut" class="donut-ring" style="--pct:58;" title="Margen global"></div>
+            </div>
+          </article>
+
+          <div class="mini-kpi-pair">
+            <article class="soft-card">
+              <span class="kpi-label">Categoría Líder</span>
+              <strong style="display:block;font-size:1.05rem;margin-top:0.2rem;" id="kpiTopCat">Skincare</strong>
+              <span class="kpi-delta" style="margin-left:0;" id="kpiTopCatShare">60% ingresos</span>
+              <div style="margin-top:0.55rem;font-size:0.7rem;color:var(--text-muted);" id="kpiLowStockMini">4 alertas stock bajo</div>
+            </article>
+
+            <article class="soft-card">
+              <span class="kpi-label">Ticket Promedio</span>
+              <strong style="display:block;font-size:1.05rem;margin-top:0.2rem;" id="kpiTicket">$0</strong>
+              <div class="mini-bars" id="miniPeakBars" aria-hidden="true"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fila 2: Top 3 Productos con Anillos de Progreso (estilo Brighten & Radiate) -->
+      <section id="top-productos">
+        <div class="filter-strip" style="margin-bottom:0.85rem;">
+          <div>
+            <h2 style="font-family:var(--font-serif);font-size:1.25rem;">Productos Destacados por Ingresos</h2>
+            <p style="font-size:0.78rem;color:var(--text-muted);">Top 3 del periodo seleccionado con su margen bruto y stock actual.</p>
+          </div>
+          <span class="badge badge-blush" id="top3Note">Top 3 de 15 SKUs</span>
+        </div>
+
+        <div id="featuredProductsGrid" class="featured-grid"></div>
+      </section>
+
+      <!-- Fila 3: Gráfica Mensual Dinámica (Ancho Completo con Filtros y Meta) -->
+      <section id="analitica-picos" class="soft-card chart-panel">
+        <div class="chart-toolbar">
+          <div>
+            <h2 style="font-family:var(--font-serif);font-size:1.22rem;">Evolución Mensual Dinámica y Meta Comercial</h2>
+            <p style="font-size:0.76rem;color:var(--text-muted);">Filtra por categoría, cambia de métrica y ajusta tu meta mensual para evaluar el cumplimiento.</p>
+          </div>
+
+          <div class="chart-controls">
+            <select id="chartCatFilter" class="soft-pill" aria-label="Filtrar gráfica por categoría">
+              <option value="ALL">Categoría: Todas</option>
+              <option value="Skincare">Skincare</option>
+              <option value="Maquillaje">Maquillaje</option>
+              <option value="Cuidado Corporal">Cuidado Corporal</option>
+            </select>
+
+            <select id="chartMetricFilter" class="soft-pill" aria-label="Seleccionar métrica">
+              <option value="ingresos">Métrica: Ingresos (COP)</option>
+              <option value="unidades">Métrica: Unidades</option>
+            </select>
+
+            <button id="chartPeakOnlyBtn" class="soft-pill" type="button">★ Solo fechas pico</button>
+
+            <label class="goal-control" for="chartGoalInput">
+              <span>🎯 Meta:</span>
+              <input id="chartGoalInput" type="number" min="0" step="100000" value="2000000" aria-label="Meta mensual" />
+            </label>
+          </div>
+        </div>
+
+        <div class="chart-summary-strip">
+          <div class="chart-legend-inline">
+            <span class="legend-item"><i class="legend-swatch" style="background:#c9757a;"></i>Superó la meta</span>
+            <span class="legend-item"><i class="legend-swatch" style="background:#e5989b;"></i>Mes con fecha especial</span>
+            <span class="legend-item"><i class="legend-swatch" style="background:#e6dbd7;"></i>Mes regular</span>
+            <span class="legend-item"><i class="legend-swatch" style="background:#1f1b1a;border-radius:2px;height:3px;"></i>Línea de meta</span>
+          </div>
+          <strong id="goalAchievementText" style="color:var(--accent-deep);">0 de 0 meses cumplieron la meta</strong>
+        </div>
+
+        <div class="chart-scroll">
+          <div class="dynamic-chart-stage">
+            <div id="monthlyChart" class="chart-plot-area" aria-label="Gráfica mensual dinámica"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fila 3B: Alertas de Stock + Proyección Semanal (2 Columnas Espaciosas) -->
+      <section class="alerts-forecast-grid">
+        <article class="soft-card">
+          <div class="kpi-split-row" style="margin-bottom:0.85rem;">
+            <div>
+              <h3 style="font-family:var(--font-serif);font-size:1.12rem;">Alertas de Inventario Bajo</h3>
+              <p style="font-size:0.75rem;color:var(--text-muted);">Productos con ≤ 10 unidades disponibles en bodega.</p>
+            </div>
+            <span class="badge badge-danger" id="kpiAlertasCount">0 alertas</span>
+          </div>
+          <div id="lowStockList" class="alert-list"></div>
+        </article>
+
+        <article class="soft-card" style="background:linear-gradient(145deg,#ffffff 0%,#fdf3f2 100%);display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="kpi-split-row" style="margin-bottom:0.45rem;">
+              <h3 style="font-family:var(--font-serif);font-size:1.12rem;">Proyección Simple (7 días)</h3>
+              <span class="badge badge-blush">Estimación simple</span>
+            </div>
+            <p style="font-size:0.76rem;color:var(--text-secondary);">
+              Cálculo basado en el promedio diario del periodo seleccionado (no es un modelo predictivo avanzado).
+            </p>
+
+            <div class="forecast-metrics-grid">
+              <div class="forecast-mini-box">
+                <span class="kpi-label">Ventas est. próxima semana</span>
+                <strong style="display:block;font-size:1.25rem;margin-top:0.2rem;" id="forecastSales">$0</strong>
+              </div>
+              <div class="forecast-mini-box">
+                <span class="kpi-label">Unidades estimadas</span>
+                <strong style="display:block;font-size:1.25rem;margin-top:0.2rem;color:var(--accent-deep);" id="forecastUnits">0 uds</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert-item" style="background:#ffffff;">
+            <div class="alert-item-info">
+              <strong>Prioridad de reposición inmediata</strong>
+              <span style="font-size:0.74rem;color:var(--text-muted);">Sérum Vitamina C (7 uds) y Protector Solar (6 uds) lideran la demanda semanal.</span>
+            </div>
+            <span class="badge badge-danger">Urgente</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Fila 4: Tabla Completa de Rentabilidad -->
+      <section id="rentabilidad" class="soft-card">
+        <div class="kpi-split-row" style="margin-bottom:0.75rem;">
+          <div>
+            <h2 style="font-family:var(--font-serif);font-size:1.15rem;">Rentabilidad e Inventario (15 Productos)</h2>
+            <p style="font-size:0.75rem;color:var(--text-muted);">Datos cruzados en vivo entre ventas.json e inventario.json.</p>
+          </div>
+          <span class="badge badge-neutral" id="tableCount">15 SKUs</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Uds</th>
+                <th>Ingresos</th>
+                <th>Utilidad</th>
+                <th>Margen</th>
+                <th>Stock</th>
+              </tr>
+            </thead>
+            <tbody id="fullTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Fila 5: Resumen Ejecutivo (5 Hallazgos, 3 Insights, 3 Recomendaciones) -->
+      <section class="featured-grid" id="executiveSummary"></section>
+
+      <!-- Banner Inferior: Acceso directo a los 3 Emails HTML (estilo Skincare Tips) -->
+      <section id="campanas-email" class="tips-banner">
+        <div class="tips-left">
+          <div class="tips-icon">✉</div>
+          <div>
+            <strong style="display:block;font-size:0.92rem;">Campañas de Email Marketing listas ✨</strong>
+            <span style="font-size:0.78rem;color:var(--text-secondary);">
+              3 correos HTML diseñados con los insights reales del análisis y CTA hacia la tienda.
+            </span>
+          </div>
+        </div>
+
+        <div class="tips-actions">
+          <a href="emails/email-01.html" target="_blank" class="btn-blush">Email 1: Estrella ↗</a>
+          <a href="emails/email-02.html" target="_blank" class="btn-blush">Email 2: Popularidad ↗</a>
+          <a href="emails/email-03.html" target="_blank" class="btn-dark">Email 3: Corporal 15% ↗</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="chartTooltip" class="chart-tooltip" role="tooltip"></div>
+  <script src="js/admin.js"></script>
+</body>
+</html>

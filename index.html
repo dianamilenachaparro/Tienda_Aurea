@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurea Colombia — Tienda de Cosmética Botánica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Navegación lateral">
+      <a href="index.html" class="brand-lockup">
+        <div class="brand-mark">✿</div>
+        <div class="brand-text">
+          <strong>AUREA</strong>
+          <span>COLOMBIA</span>
+        </div>
+      </a>
+
+      <nav class="side-nav">
+        <a href="index.html" class="side-link active">🛍 Tienda Virtual</a>
+        <a href="admin.html" class="side-link">◈ Dashboard Admin</a>
+        <a href="emails/email-01.html" target="_blank" class="side-link">✉ Email 1 · Estrella</a>
+        <a href="emails/email-02.html" target="_blank" class="side-link">✉ Email 2 · Rutina</a>
+        <a href="emails/email-03.html" target="_blank" class="side-link">✉ Email 3 · Corporal</a>
+      </nav>
+
+      <div class="side-promo">
+        <span class="side-promo-tag">Ritual Corporal · 15% OFF</span>
+        <h4>Café & Panela</h4>
+        <p>Usa el código <strong>AUREA15</strong> en nuestra línea de Cuidado Corporal.</p>
+        <button class="btn-dark" id="promoCorpBtn" style="width:100%;" type="button">Ver Corporal ↗</button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-area">
+      <header class="topbar">
+        <div class="search-pill">
+          <span>🔍</span>
+          <input id="searchInput" type="search" placeholder="Buscar productos, ingredientes..." aria-label="Buscar producto" />
+        </div>
+
+        <div class="topbar-controls">
+          <select id="sortSelect" class="soft-pill" aria-label="Ordenar productos">
+            <option value="popular">Más vendidos</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="price-desc">Precio: mayor a menor</option>
+          </select>
+          <a href="admin.html" class="soft-pill">◈ Dashboard</a>
+          <button id="cartOpenBtn" class="btn-dark" type="button">
+            Carrito · <span id="cartCount">0</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero Store -->
+      <section class="hero-card">
+        <div>
+          <span class="hero-eyebrow">Hecho en Colombia · Ingredientes Limpios ✨</span>
+          <h1 class="hero-title">
+            Piel Saludable.<br />
+            Belleza <span class="accent-word">Auténtica.</span>
+          </h1>
+          <p class="hero-desc">
+            Fórmulas botánicas con café verde, aguacate, cacao amazónico y maracuyá.
+            Diseñadas para tu rutina diaria con resultados reales.
+          </p>
+          <a href="#catalogo" class="btn-blush">
+            Explorar Productos <span class="circle-arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-media-wrap">
+          <img
+            class="hero-photo"
+            src="img/hero-aurea.jpg"
+            alt="Colección Aurea Colombia"
+            onerror="if(!this.dataset.p){this.dataset.p=1;this.src='img/hero-aurea.png';}else if(!this.dataset.w){this.dataset.w=1;this.src='img/hero-aurea.webp';}else{this.style.display='none';}"
+          />
+        </div>
+      </section>
+
+      <!-- Filtros Categoría -->
+      <section id="catalogo" class="filter-strip">
+        <div class="filter-pills" role="group" aria-label="Filtrar por categoría">
+          <button class="soft-pill active" data-category="Todos" type="button">Todas las categorías</button>
+          <button class="soft-pill" data-category="Skincare" type="button">Skincare</button>
+          <button class="soft-pill" data-category="Maquillaje" type="button">Maquillaje</button>
+          <button class="soft-pill" data-category="Cuidado Corporal" type="button">Cuidado Corporal</button>
+        </div>
+        <span id="catalogCounter" style="font-size:0.78rem;color:var(--text-muted);">Cargando productos...</span>
+      </section>
+
+      <!-- Grid Productos -->
+      <section id="productGrid" class="product-grid" aria-live="polite"></section>
+
+      <!-- Banner inferior -->
+      <section class="tips-banner">
+        <div class="tips-left">
+          <div class="tips-icon">✿</div>
+          <div>
+            <strong style="display:block;font-size:0.9rem;">Tip Aurea del día ✨</strong>
+            <span style="font-size:0.78rem;color:var(--text-secondary);">
+              Aplica tu Sérum de Vitamina C & Café Verde antes del Protector Solar Mineral SPF 50+ para potenciar la luminosidad.
+            </span>
+          </div>
+        </div>
+        <a href="admin.html" class="btn-blush">Ver Analítica Comercial <span class="circle-arrow">↗</span></a>
+      </section>
+    </main>
+  </div>
+
+  <!-- Carrito -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Carrito de compras">
+    <div class="kpi-split-row">
+      <h3 style="font-family:var(--font-serif);">Tu Carrito</h3>
+      <button id="cartCloseBtn" class="qty-btn" type="button" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div style="border-top:1px solid var(--border);padding-top:1rem;">
+      <div class="kpi-split-row" style="margin-bottom:0.85rem;font-weight:700;">
+        <span>Total estimado</span>
+        <span id="cartTotal">$0 COP</span>
+      </div>
+      <button id="checkoutBtn" class="btn-dark" style="width:100%;" type="button">Finalizar pedido (Demo)</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

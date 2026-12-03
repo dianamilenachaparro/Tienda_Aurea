@@ -1,0 +1,2402 @@
+[
+  {
+    "fecha": "2025-01-05",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-01-06",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 1,
+    "valor_unitario": 36000,
+    "total": 36000
+  },
+  {
+    "fecha": "2025-01-11",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-01-15",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 2,
+    "valor_unitario": 94000,
+    "total": 188000
+  },
+  {
+    "fecha": "2025-01-16",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-01-19",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 3,
+    "valor_unitario": 64000,
+    "total": 192000
+  },
+  {
+    "fecha": "2025-01-27",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-01-29",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-02-04",
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "cantidad": 2,
+    "valor_unitario": 45000,
+    "total": 90000
+  },
+  {
+    "fecha": "2025-02-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-02-08",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2025-02-12",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-02-15",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2025-02-17",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2025-02-21",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2025-02-22",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 2,
+    "valor_unitario": 48000,
+    "total": 96000
+  },
+  {
+    "fecha": "2025-02-26",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-02-28",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-02-28",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-03-06",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-03-06",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 4,
+    "valor_unitario": 78000,
+    "total": 312000
+  },
+  {
+    "fecha": "2025-03-06",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 3,
+    "valor_unitario": 69000,
+    "total": 207000
+  },
+  {
+    "fecha": "2025-03-06",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2025-03-07",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 3,
+    "valor_unitario": 42000,
+    "total": 126000
+  },
+  {
+    "fecha": "2025-03-07",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 3,
+    "valor_unitario": 56000,
+    "total": 168000
+  },
+  {
+    "fecha": "2025-03-09",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2025-03-14",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 2,
+    "valor_unitario": 56000,
+    "total": 112000
+  },
+  {
+    "fecha": "2025-03-21",
+    "id_producto": "AUR-012",
+    "producto": "Aceite Corporal Seco de Maracuyá y Jojoba",
+    "cantidad": 1,
+    "valor_unitario": 72000,
+    "total": 72000
+  },
+  {
+    "fecha": "2025-03-29",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-03-30",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-04-02",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-04-09",
+    "id_producto": "AUR-011",
+    "producto": "Exfoliante Corporal de Café Colombiano y Panela",
+    "cantidad": 1,
+    "valor_unitario": 55000,
+    "total": 55000
+  },
+  {
+    "fecha": "2025-04-10",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-04-15",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2025-04-20",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2025-04-30",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 1,
+    "valor_unitario": 56000,
+    "total": 56000
+  },
+  {
+    "fecha": "2025-05-01",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-05-03",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2025-05-04",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-05-07",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-05-07",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 5,
+    "valor_unitario": 82000,
+    "total": 410000
+  },
+  {
+    "fecha": "2025-05-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 4,
+    "valor_unitario": 85000,
+    "total": 340000
+  },
+  {
+    "fecha": "2025-05-08",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 3,
+    "valor_unitario": 42000,
+    "total": 126000
+  },
+  {
+    "fecha": "2025-05-08",
+    "id_producto": "AUR-015",
+    "producto": "Crema Reparadora de Manos de Caléndula y Avena",
+    "cantidad": 2,
+    "valor_unitario": 38000,
+    "total": 76000
+  },
+  {
+    "fecha": "2025-05-09",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 4,
+    "valor_unitario": 78000,
+    "total": 312000
+  },
+  {
+    "fecha": "2025-05-10",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 4,
+    "valor_unitario": 85000,
+    "total": 340000
+  },
+  {
+    "fecha": "2025-05-11",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 5,
+    "valor_unitario": 85000,
+    "total": 425000
+  },
+  {
+    "fecha": "2025-05-11",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 4,
+    "valor_unitario": 48000,
+    "total": 192000
+  },
+  {
+    "fecha": "2025-05-11",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 2,
+    "valor_unitario": 82000,
+    "total": 164000
+  },
+  {
+    "fecha": "2025-05-11",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 2,
+    "valor_unitario": 36000,
+    "total": 72000
+  },
+  {
+    "fecha": "2025-05-12",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2025-05-14",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2025-05-17",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 3,
+    "valor_unitario": 94000,
+    "total": 282000
+  },
+  {
+    "fecha": "2025-05-20",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-05-24",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2025-05-24",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2025-05-28",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-05-29",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-05-31",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2025-06-04",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2025-06-08",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-06-08",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 2,
+    "valor_unitario": 56000,
+    "total": 112000
+  },
+  {
+    "fecha": "2025-06-12",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2025-06-15",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-06-18",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-06-21",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2025-07-02",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 1,
+    "valor_unitario": 36000,
+    "total": 36000
+  },
+  {
+    "fecha": "2025-07-02",
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "cantidad": 1,
+    "valor_unitario": 45000,
+    "total": 45000
+  },
+  {
+    "fecha": "2025-07-16",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2025-07-24",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-07-28",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2025-07-29",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-07-31",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 3,
+    "valor_unitario": 69000,
+    "total": 207000
+  },
+  {
+    "fecha": "2025-08-08",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 1,
+    "valor_unitario": 36000,
+    "total": 36000
+  },
+  {
+    "fecha": "2025-08-09",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2025-08-14",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-08-14",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 3,
+    "valor_unitario": 56000,
+    "total": 168000
+  },
+  {
+    "fecha": "2025-08-26",
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "cantidad": 1,
+    "valor_unitario": 45000,
+    "total": 45000
+  },
+  {
+    "fecha": "2025-08-30",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2025-09-06",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-09-08",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2025-09-09",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 2,
+    "valor_unitario": 48000,
+    "total": 96000
+  },
+  {
+    "fecha": "2025-09-10",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-09-11",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 2,
+    "valor_unitario": 82000,
+    "total": 164000
+  },
+  {
+    "fecha": "2025-09-15",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2025-09-17",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-09-17",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 4,
+    "valor_unitario": 36000,
+    "total": 144000
+  },
+  {
+    "fecha": "2025-09-18",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 2,
+    "valor_unitario": 49000,
+    "total": 98000
+  },
+  {
+    "fecha": "2025-09-18",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 4,
+    "valor_unitario": 94000,
+    "total": 376000
+  },
+  {
+    "fecha": "2025-09-19",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2025-09-19",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 4,
+    "valor_unitario": 69000,
+    "total": 276000
+  },
+  {
+    "fecha": "2025-09-19",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 3,
+    "valor_unitario": 94000,
+    "total": 282000
+  },
+  {
+    "fecha": "2025-09-20",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-09-20",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 2,
+    "valor_unitario": 48000,
+    "total": 96000
+  },
+  {
+    "fecha": "2025-09-20",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2025-09-20",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 3,
+    "valor_unitario": 94000,
+    "total": 282000
+  },
+  {
+    "fecha": "2025-09-20",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 3,
+    "valor_unitario": 36000,
+    "total": 108000
+  },
+  {
+    "fecha": "2025-09-21",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-09-21",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 4,
+    "valor_unitario": 78000,
+    "total": 312000
+  },
+  {
+    "fecha": "2025-09-22",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-09-24",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2025-09-24",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2025-09-30",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 2,
+    "valor_unitario": 48000,
+    "total": 96000
+  },
+  {
+    "fecha": "2025-10-03",
+    "id_producto": "AUR-011",
+    "producto": "Exfoliante Corporal de Café Colombiano y Panela",
+    "cantidad": 2,
+    "valor_unitario": 55000,
+    "total": 110000
+  },
+  {
+    "fecha": "2025-10-04",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2025-10-08",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-10-16",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-10-21",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 1,
+    "valor_unitario": 36000,
+    "total": 36000
+  },
+  {
+    "fecha": "2025-10-22",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-10-23",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2025-10-30",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-11-03",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-11-05",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2025-11-06",
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "cantidad": 1,
+    "valor_unitario": 45000,
+    "total": 45000
+  },
+  {
+    "fecha": "2025-11-07",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2025-11-12",
+    "id_producto": "AUR-015",
+    "producto": "Crema Reparadora de Manos de Caléndula y Avena",
+    "cantidad": 1,
+    "valor_unitario": 38000,
+    "total": 38000
+  },
+  {
+    "fecha": "2025-11-15",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 3,
+    "valor_unitario": 56000,
+    "total": 168000
+  },
+  {
+    "fecha": "2025-11-25",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2025-11-26",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-11-26",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 3,
+    "valor_unitario": 42000,
+    "total": 126000
+  },
+  {
+    "fecha": "2025-11-27",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-11-27",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 3,
+    "valor_unitario": 94000,
+    "total": 282000
+  },
+  {
+    "fecha": "2025-11-28",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-11-28",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-11-28",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 2,
+    "valor_unitario": 36000,
+    "total": 72000
+  },
+  {
+    "fecha": "2025-11-29",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-11-30",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2025-11-30",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 4,
+    "valor_unitario": 82000,
+    "total": 328000
+  },
+  {
+    "fecha": "2025-11-30",
+    "id_producto": "AUR-012",
+    "producto": "Aceite Corporal Seco de Maracuyá y Jojoba",
+    "cantidad": 5,
+    "valor_unitario": 72000,
+    "total": 360000
+  },
+  {
+    "fecha": "2025-12-08",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2025-12-16",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2025-12-16",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 5,
+    "valor_unitario": 78000,
+    "total": 390000
+  },
+  {
+    "fecha": "2025-12-17",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-12-17",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-12-17",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2025-12-18",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 2,
+    "valor_unitario": 49000,
+    "total": 98000
+  },
+  {
+    "fecha": "2025-12-19",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2025-12-19",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2025-12-19",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 5,
+    "valor_unitario": 42000,
+    "total": 210000
+  },
+  {
+    "fecha": "2025-12-20",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 2,
+    "valor_unitario": 82000,
+    "total": 164000
+  },
+  {
+    "fecha": "2025-12-21",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2025-12-21",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2025-12-22",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2025-12-22",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 2,
+    "valor_unitario": 49000,
+    "total": 98000
+  },
+  {
+    "fecha": "2025-12-22",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 3,
+    "valor_unitario": 42000,
+    "total": 126000
+  },
+  {
+    "fecha": "2025-12-23",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2025-12-23",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 3,
+    "valor_unitario": 69000,
+    "total": 207000
+  },
+  {
+    "fecha": "2025-12-23",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 4,
+    "valor_unitario": 49000,
+    "total": 196000
+  },
+  {
+    "fecha": "2025-12-24",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2025-12-26",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2025-12-29",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-01-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-01-12",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-01-15",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 2,
+    "valor_unitario": 56000,
+    "total": 112000
+  },
+  {
+    "fecha": "2026-01-20",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-01-21",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2026-01-22",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-01-27",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-01-30",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 2,
+    "valor_unitario": 94000,
+    "total": 188000
+  },
+  {
+    "fecha": "2026-02-01",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-02-01",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 2,
+    "valor_unitario": 82000,
+    "total": 164000
+  },
+  {
+    "fecha": "2026-02-02",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-02-09",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-02-12",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-02-15",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-02-16",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-02-20",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-02-21",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-02-26",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-03-01",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-03-02",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-03-04",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-03-05",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-03-06",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2026-03-06",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 4,
+    "valor_unitario": 94000,
+    "total": 376000
+  },
+  {
+    "fecha": "2026-03-06",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-03-07",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2026-03-07",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2026-03-07",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-03-07",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 2,
+    "valor_unitario": 36000,
+    "total": 72000
+  },
+  {
+    "fecha": "2026-03-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-03-08",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2026-03-08",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 2,
+    "valor_unitario": 94000,
+    "total": 188000
+  },
+  {
+    "fecha": "2026-03-09",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2026-03-09",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2026-03-09",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2026-03-12",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-03-14",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2026-03-15",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2026-03-15",
+    "id_producto": "AUR-012",
+    "producto": "Aceite Corporal Seco de Maracuyá y Jojoba",
+    "cantidad": 1,
+    "valor_unitario": 72000,
+    "total": 72000
+  },
+  {
+    "fecha": "2026-03-18",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-03-22",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-03-24",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-03-27",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-03-30",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-04-03",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 1,
+    "valor_unitario": 64000,
+    "total": 64000
+  },
+  {
+    "fecha": "2026-04-11",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-04-12",
+    "id_producto": "AUR-011",
+    "producto": "Exfoliante Corporal de Café Colombiano y Panela",
+    "cantidad": 1,
+    "valor_unitario": 55000,
+    "total": 55000
+  },
+  {
+    "fecha": "2026-04-13",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 1,
+    "valor_unitario": 64000,
+    "total": 64000
+  },
+  {
+    "fecha": "2026-04-15",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-04-18",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-04-20",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-04-23",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-04-25",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2026-04-26",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-05-03",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2026-05-05",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-05-07",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-05-07",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 3,
+    "valor_unitario": 56000,
+    "total": 168000
+  },
+  {
+    "fecha": "2026-05-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 4,
+    "valor_unitario": 85000,
+    "total": 340000
+  },
+  {
+    "fecha": "2026-05-08",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 4,
+    "valor_unitario": 48000,
+    "total": 192000
+  },
+  {
+    "fecha": "2026-05-09",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2026-05-09",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 3,
+    "valor_unitario": 69000,
+    "total": 207000
+  },
+  {
+    "fecha": "2026-05-09",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 4,
+    "valor_unitario": 49000,
+    "total": 196000
+  },
+  {
+    "fecha": "2026-05-09",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-05-09",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 2,
+    "valor_unitario": 56000,
+    "total": 112000
+  },
+  {
+    "fecha": "2026-05-11",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 3,
+    "valor_unitario": 78000,
+    "total": 234000
+  },
+  {
+    "fecha": "2026-05-11",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 4,
+    "valor_unitario": 48000,
+    "total": 192000
+  },
+  {
+    "fecha": "2026-05-11",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2026-05-12",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 4,
+    "valor_unitario": 49000,
+    "total": 196000
+  },
+  {
+    "fecha": "2026-05-15",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2026-05-17",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-05-25",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-05-26",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2026-05-26",
+    "id_producto": "AUR-014",
+    "producto": "Bruma Corporal Relajante de Lavanda y Romero",
+    "cantidad": 2,
+    "valor_unitario": 45000,
+    "total": 90000
+  },
+  {
+    "fecha": "2026-05-30",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2026-06-03",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-06-07",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-06-08",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 2,
+    "valor_unitario": 64000,
+    "total": 128000
+  },
+  {
+    "fecha": "2026-06-09",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2026-06-16",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-06-25",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-06-27",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-06-30",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 2,
+    "valor_unitario": 49000,
+    "total": 98000
+  },
+  {
+    "fecha": "2026-07-06",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-07-07",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-07-15",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-07-16",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-07-16",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-07-19",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-07-21",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 1,
+    "valor_unitario": 94000,
+    "total": 94000
+  },
+  {
+    "fecha": "2026-07-24",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2026-07-29",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2026-07-30",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 3,
+    "valor_unitario": 85000,
+    "total": 255000
+  },
+  {
+    "fecha": "2026-08-01",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 1,
+    "valor_unitario": 56000,
+    "total": 56000
+  },
+  {
+    "fecha": "2026-08-11",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-08-13",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-08-14",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-08-15",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-08-19",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-08-20",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-08-25",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-08-27",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 1,
+    "valor_unitario": 82000,
+    "total": 82000
+  },
+  {
+    "fecha": "2026-08-31",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-09-04",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2026-09-11",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-09-15",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-09-17",
+    "id_producto": "AUR-005",
+    "producto": "Contorno de Ojos con Cafeína y Péptidos",
+    "cantidad": 3,
+    "valor_unitario": 82000,
+    "total": 246000
+  },
+  {
+    "fecha": "2026-09-17",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 2,
+    "valor_unitario": 94000,
+    "total": 188000
+  },
+  {
+    "fecha": "2026-09-18",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 2,
+    "valor_unitario": 69000,
+    "total": 138000
+  },
+  {
+    "fecha": "2026-09-18",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 4,
+    "valor_unitario": 49000,
+    "total": 196000
+  },
+  {
+    "fecha": "2026-09-18",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 2,
+    "valor_unitario": 36000,
+    "total": 72000
+  },
+  {
+    "fecha": "2026-09-20",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2026-09-20",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 2,
+    "valor_unitario": 48000,
+    "total": 96000
+  },
+  {
+    "fecha": "2026-09-20",
+    "id_producto": "AUR-007",
+    "producto": "Base Sérum Cobertura Ligera",
+    "cantidad": 4,
+    "valor_unitario": 94000,
+    "total": 376000
+  },
+  {
+    "fecha": "2026-09-21",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 4,
+    "valor_unitario": 48000,
+    "total": 192000
+  },
+  {
+    "fecha": "2026-09-21",
+    "id_producto": "AUR-009",
+    "producto": "Polvo Translúcido Matificante de Arroz",
+    "cantidad": 2,
+    "valor_unitario": 56000,
+    "total": 112000
+  },
+  {
+    "fecha": "2026-09-24",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 1,
+    "valor_unitario": 64000,
+    "total": 64000
+  },
+  {
+    "fecha": "2026-09-29",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-10-06",
+    "id_producto": "AUR-015",
+    "producto": "Crema Reparadora de Manos de Caléndula y Avena",
+    "cantidad": 1,
+    "valor_unitario": 38000,
+    "total": 38000
+  },
+  {
+    "fecha": "2026-10-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-10-10",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-10-11",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 3,
+    "valor_unitario": 36000,
+    "total": 108000
+  },
+  {
+    "fecha": "2026-10-12",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-10-12",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-10-15",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-11-04",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-11-06",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-11-08",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-11-10",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 1,
+    "valor_unitario": 49000,
+    "total": 49000
+  },
+  {
+    "fecha": "2026-11-11",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 1,
+    "valor_unitario": 69000,
+    "total": 69000
+  },
+  {
+    "fecha": "2026-11-12",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 1,
+    "valor_unitario": 42000,
+    "total": 42000
+  },
+  {
+    "fecha": "2026-11-13",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 1,
+    "valor_unitario": 78000,
+    "total": 78000
+  },
+  {
+    "fecha": "2026-11-13",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 1,
+    "valor_unitario": 48000,
+    "total": 48000
+  },
+  {
+    "fecha": "2026-11-20",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2026-11-21",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 1,
+    "valor_unitario": 85000,
+    "total": 85000
+  },
+  {
+    "fecha": "2026-11-23",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 2,
+    "valor_unitario": 78000,
+    "total": 156000
+  },
+  {
+    "fecha": "2026-11-26",
+    "id_producto": "AUR-002",
+    "producto": "Protector Solar Mineral SPF 50+",
+    "cantidad": 4,
+    "valor_unitario": 78000,
+    "total": 312000
+  },
+  {
+    "fecha": "2026-11-26",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 3,
+    "valor_unitario": 64000,
+    "total": 192000
+  },
+  {
+    "fecha": "2026-11-27",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 4,
+    "valor_unitario": 48000,
+    "total": 192000
+  },
+  {
+    "fecha": "2026-11-27",
+    "id_producto": "AUR-004",
+    "producto": "Crema Hidratante de Aguacate y Niacinamida",
+    "cantidad": 3,
+    "valor_unitario": 69000,
+    "total": 207000
+  },
+  {
+    "fecha": "2026-11-27",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 3,
+    "valor_unitario": 42000,
+    "total": 126000
+  },
+  {
+    "fecha": "2026-11-27",
+    "id_producto": "AUR-010",
+    "producto": "Bálsamo Labial Reparador de Cacao Amazónico",
+    "cantidad": 2,
+    "valor_unitario": 36000,
+    "total": 72000
+  },
+  {
+    "fecha": "2026-11-28",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 2,
+    "valor_unitario": 85000,
+    "total": 170000
+  },
+  {
+    "fecha": "2026-11-28",
+    "id_producto": "AUR-013",
+    "producto": "Manteca Corporal Nutritiva de Copoazú y Karité",
+    "cantidad": 4,
+    "valor_unitario": 64000,
+    "total": 256000
+  },
+  {
+    "fecha": "2026-11-29",
+    "id_producto": "AUR-003",
+    "producto": "Gel Limpiador Facial de Aloe y Té Verde",
+    "cantidad": 3,
+    "valor_unitario": 48000,
+    "total": 144000
+  },
+  {
+    "fecha": "2026-11-29",
+    "id_producto": "AUR-006",
+    "producto": "Tinta Labial y Rubor Frutos del Bosque",
+    "cantidad": 3,
+    "valor_unitario": 49000,
+    "total": 147000
+  },
+  {
+    "fecha": "2026-11-29",
+    "id_producto": "AUR-008",
+    "producto": "Pestañina Fortalecedora con Aceite de Ricino",
+    "cantidad": 2,
+    "valor_unitario": 42000,
+    "total": 84000
+  },
+  {
+    "fecha": "2026-11-30",
+    "id_producto": "AUR-001",
+    "producto": "Sérum Vitamina C & Café Verde",
+    "cantidad": 4,
+    "valor_unitario": 85000,
+    "total": 340000
+  },
+  {
+    "fecha": "2026-11-30",
+    "id_producto": "AUR-011",
+    "producto": "Exfoliante Corporal de Café Colombiano y Panela",
+    "cantidad": 4,
+    "valor_unitario": 55000,
+    "total": 220000
+  }
+]
